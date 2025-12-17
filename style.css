@@ -1,0 +1,145 @@
+:root {
+    --gold: #c5a059;
+    --dark-blue: #0f172a;
+    --navy: #1e293b;
+    --light-gray: #f8fafc;
+    --white: #ffffff;
+}
+
+/* ФИКСИРОВАННАЯ ШИРИНА (ОТКЛЮЧАЕМ МОБИЛЬНУЮ ВЕРСТКУ) */
+body {
+    min-width: 1200px;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    color: #334155;
+    background-color: var(--light-gray);
+    background-image: url("https://www.transparenttextures.com/patterns/cubes.png");
+}
+
+/* ЛОГИКА ПЕРЕВОДА (БЕЗУСЛОВНАЯ) */
+.ru, .ro { display: none !important; }
+
+body.lang-ru .ru { display: inline-block !important; }
+body.lang-ro .ro { display: inline-block !important; }
+
+/* Шапка */
+header {
+    position: relative;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    color: var(--white);
+    text-align: center;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(to bottom, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.7));
+}
+
+.lang-switcher {
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    z-index: 100;
+}
+
+.lang-switcher button {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+    opacity: 0.5;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.lang-switcher button.active {
+    opacity: 1;
+    color: var(--gold);
+    border-bottom: 2px solid var(--gold);
+}
+
+.header-content {
+    position: relative;
+    z-index: 10;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    margin: 10px 0;
+    letter-spacing: 5px;
+}
+
+.profile-photo {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid var(--gold);
+    margin: 20px auto;
+    object-fit: cover;
+}
+
+.subtitle {
+    font-size: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+/* Контент */
+.container {
+    width: 1100px;
+    margin: -100px auto 100px;
+    position: relative;
+    z-index: 20;
+}
+
+.about-section {
+    background: var(--white);
+    padding: 80px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+    display: flex;
+}
+
+.about-text { flex: 3; font-size: 1.4rem; padding-right: 50px; }
+.about-stat { flex: 1; background: var(--light-gray); padding: 40px; text-align: center; border-top: 5px solid var(--gold); }
+
+.stat-number { font-size: 5rem; font-weight: 900; color: var(--gold); }
+.stat-desc { font-size: 1.1rem; font-weight: 700; text-transform: uppercase; }
+
+.section-title { text-align: center; font-family: 'Playfair Display', serif; font-size: 3.5rem; margin: 100px 0 50px; }
+
+.services-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    flex: 1;
+    background: var(--white);
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); background: var(--navy); color: white; }
+
+.cta-btn {
+    background: var(--gold);
+    color: white;
+    padding: 20px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+footer { background: var(--dark-blue); color: white; padding: 100px; text-align: center; }
+.phone { font-size: 3.5rem; color: var(--gold); font-weight: bold; display: block; margin: 40px 0; }

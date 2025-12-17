@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ион Чебану | Международное право и миграция</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lang-ru"> <header>
+    <div class="overlay"></div>
+
+    <div class="lang-switcher">
+        <button type="button" onclick="changeLang('ru')" id="btn-ru" class="active">RU</button>
+        <span>|</span>
+        <button type="button" onclick="changeLang('ro')" id="btn-ro">RO</button>
+    </div>
+
+    <div class="header-content">
+        <div class="experience-label">
+            <span class="ru">Экспертиза с 1999 года</span>
+            <span class="ro">Expertiză din 1999</span>
+        </div>
+        <h1>
+            <span class="ru">ИОН ЧЕБАНУ</span>
+            <span class="ro">ION CEBANU</span>
+        </h1>
+        <div class="line-separator"></div>
+        <img src="фото.jpg" alt="Ион Чебану" class="profile-photo">
+        <p class="subtitle">
+            <span class="ru">Международное юридическое право и сопровождение миграционных процессов</span>
+            <span class="ro">Drept juridic internațional și asistență în procesele de migrație</span>
+        </p>
+        <div class="header-btns">
+            <a href="#contact" class="cta-btn main-btn">
+                <span class="ru">Связаться со специалистом</span>
+                <span class="ro">Contactați specialistul</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<div class="main-wrapper">
+    <div class="container">
+        <section class="about-section">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-tag">
+                        <span class="ru">Опыт работы</span>
+                        <span class="ro">Experiență de muncă</span>
+                    </span>
+                    <h2>
+                        <span class="ru">Более 25 лет в области юриспруденции</span>
+                        <span class="ro">Peste 25 de ani în domeniul jurisprudenței</span>
+                    </h2>
+                    <p>
+                        <span class="ru">Многолетний стаж в области миграции и международного права позволяет предоставлять надежную помощь, адаптированную под современные вызовы. Мы не просто оформляем документы — мы строим юридический фундамент для вашего будущего в новой стране.</span>
+                        <span class="ro">Experiența vastă în domeniul migrației și dreptului internațional ne permite să oferim asistență fiabilă, adaptată provocărilor moderne. Nu doar perfectăm acte — construim fundamentul juridic pentru viitorul dumneavoastră într-o țară nouă.</span>
+                    </p>
+                </div>
+                <div class="about-stat">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-desc">
+                        <span class="ru">лет успешной практики</span>
+                        <span class="ro">ani de practică de succes</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2 class="section-title">
+                <span class="ru">Специализация</span>
+                <span class="ro">Specializare</span>
+            </h2>
+            <div class="services-grid">
+                <div class="card">
+                    <div class="card-icon">EU</div>
+                    <h3>
+                        <span class="ru">Гражданство Румынии</span>
+                        <span class="ro">Cetățenia României</span>
+                    </h3>
+                    <p>
+                        <span class="ru">Профессиональное сопровождение процедур репатриации и натурализации. Работа с архивами и доказательной базой.</span>
+                        <span class="ro">Asistență profesională pentru procedurile de repatriere și naturalizare. Lucrul cu arhivele și baza probatorie.</span>
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">VISA</div>
+                    <h3>
+                        <span class="ru">Визовая поддержка</span>
+                        <span class="ro">Asistență pentru vize</span>
+                    </h3>
+                    <p>
+                        <span class="ru">Оформление рабочих и туристических виз в страны Европы, Великобританию и США.</span>
+                        <span class="ro">Perfectarea vizelor de muncă și turistice pentru țările Europei, Marea Britanie și SUA .</span>
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">LEG</div>
+                    <h3>
+                        <span class="ru">Дипмиссии</span>
+                        <span class="ro">Misiuni diplomatice</span>
+                    </h3>
+                    <p>
+                        <span class="ru">Консультации и подготовка к интервью в посольствах Польши, Чехии, Германии, США.</span>
+                        <span class="ro">Consultanță și pregătire pentru interviuri la ambasadele Poloniei, Cehiei, Germaniei, SUA.</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+
+<footer id="contact">
+    <div class="footer-content">
+        <h2>
+            <span class="ru">Начните оформление сегодня</span>
+            <span class="ro">Începeți procesul astăzi</span>
+        </h2>
+        <div class="footer-contacts">
+            <span class="phone"> 76818472</span>
+            <span class="phone"> Chebanionadvocat@gmail.com</span>
+        </div>
+        <p class="copyright">&copy; 2025 Юридические услуги Иона Чебану</p>
+        <p class="copyright">&copy; 2025 Ion Cebanu Legal Services</p>
+
+
+    </div>
+</footer>
+
+<script>
+    function changeLang(lang) {
+        if (lang === 'ro') {
+            document.body.className = 'lang-ro';
+            document.getElementById('btn-ro').classList.add('active');
+            document.getElementById('btn-ru').classList.remove('active');
+        } else {
+            document.body.className = 'lang-ru';
+            document.getElementById('btn-ru').classList.add('active');
+            document.getElementById('btn-ro').classList.remove('active');
+        }
+    }
+</script>
+
+</body>
+</html>
